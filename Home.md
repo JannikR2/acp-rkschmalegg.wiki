@@ -47,6 +47,8 @@
 | **3.3 – Teilnehmerliste** | Als Vorstand möchte ich die Teilnehmer einer Veranstaltung einsehen können. | 2 |
 | **3.4 – Event-Kategorien** | Als Vorstand möchte ich Events kategorisieren (Arbeitseinsatz, Veranstaltung, Versammlung). |  |
 | **3.5 – Dokumente zu Events hochladen** | Als Vorstand möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können. |  |
+| **3.6 – Kalenderansicht der Events** | Als Mitglied möchte ich alle Events in einer Kalenderübersicht sehen und beim Anklicken eines Events direkt zu den Eventdetails gelangen, damit ich Termine schnell finde und darauf zugreifen kann. | 2 |
+
 
 
 ##  Epic 4: Berichte & Exporte
