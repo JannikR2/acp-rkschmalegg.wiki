@@ -13,7 +13,7 @@
 | **Gesamt**   | **80h**                 |                      |           |           |
 
 # Umfrage im Verein
-Hier findet ihr die Ergebnisse/Unterlagen zur Vereinsumfrage:
+Ergebnisse/Unterlagen zur Vereinsumfrage:
 [Aufbau und Ergebnisse der Umfrage.pdf](https://github.com/user-attachments/files/24299200/Aufbau.und.Ergebnisse.der.Umfrage.pdf)
 
 # User Stories:
