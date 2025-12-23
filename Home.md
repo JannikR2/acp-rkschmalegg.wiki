@@ -87,7 +87,7 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 | **5.1 – Mobile-optimierte Nutzung** | Als Mitglied möchte ich die Anwendung bequem am Smartphone nutzen können, damit ich mich unterwegs für Slots anmelden und den Status prüfen kann. | 2 |
 | **5.2 – Login mit Mitgliedskonto** | Als Mitglied möchte ich mich mit meinem Mitgliedskonto anmelden können, damit nur berechtigte Personen Zugriff haben. | 2 |
 | **5.3 – Mitgliedsprüfung & Name erfassen** | Als Nutzer möchte ich bei der Anmeldung **oder** spätestens bei der Eintragung in ein Event meinen Namen angeben, damit geprüft werden kann, ob ich als Mitglied in der Mitgliederliste vorhanden bin und damit ich in Listen korrekt angezeigt werde. | 1 |
-|
+
 
 ## User Stories Version 1:
 [Version 1: Anforderungen zu Beginn.docx](https://github.com/user-attachments/files/24315981/Anforderungen.zu.Beginn.docx)
