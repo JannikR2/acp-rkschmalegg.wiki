@@ -12,11 +12,11 @@
 | Jannik       | 40h                     |          15h         |    25h    |           |
 | **Gesamt**   | **80h**                 |                      |           |           |
 
-# Umfrage im Verein
+## Umfrage im Verein
 Ergebnisse/Unterlagen zur Vereinsumfrage:
 [Aufbau und Ergebnisse der Umfrage.pdf](https://github.com/user-attachments/files/24299200/Aufbau.und.Ergebnisse.der.Umfrage.pdf)
 
-# Erste Vorstands-Review: Aktueller Stand & Anforderungs-Priorisierung
+## Erste Vorstands-Review: Aktueller Stand & Anforderungs-Priorisierung
 Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgestellt und gemeinsam geprüft, ob die Anforderungen korrekt priorisiert sind und ob wichtige Punkte fehlen oder ergänzt werden müssen.
 [Neue Anforderungen nach erster Abspreche mit Vorstand.docx](https://github.com/user-attachments/files/24316012/Neue.Anforderungen.nach.erster.Abspreche.mit.Vorstand.docx)
 
