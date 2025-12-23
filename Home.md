@@ -91,3 +91,7 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 ## User Stories Version 1:
 [Version 1: Anforderungen zu Beginn.docx](https://github.com/user-attachments/files/24315981/Anforderungen.zu.Beginn.docx)
+
+# Umsetzung Hilfsmittel
+- Für die Ausformulierung der Anforderungen und die Auswertung der Umfrage wurde ChatGPT unterstützend genutzt, um die selbst erarbeiteten Inhalte sprachlich klar und verständlich auszuformulieren.
+- Für die Programmierung und die Umsetzung der Inkremente werden Copilot und ChatGPT unterstützend eingesetzt. Sie helfen bei Vorschlägen zur Umsetzung, beim Coding sowie bei der Fehleranalyse und Fehlerbehebung.
