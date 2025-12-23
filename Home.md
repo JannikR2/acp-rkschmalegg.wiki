@@ -19,7 +19,7 @@ Ergebnisse/Unterlagen zur Vereinsumfrage:
 ## Erste Vorstands-Review: Aktueller Stand & Anforderungs-Priorisierung
 Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgestellt und gemeinsam geprüft, ob die Anforderungen korrekt priorisiert sind und ob wichtige Punkte fehlen oder ergänzt werden müssen.
 
-[Neue Anforderungen nach erster Abspreche mit Vorstand.docx](https://github.com/user-attachments/files/24316012/Neue.Anforderungen.nach.erster.Abspreche.mit.Vorstand.docx)
+[Neue Anforderungen nach erster Abspreche mit Vorstand.docx](https://github.com/user-attachments/files/24316536/Neue.Anforderungen.nach.erster.Absprache.mit.Vorstand.docx)
 
 # User Stories
 
