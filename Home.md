@@ -16,7 +16,9 @@
 Ergebnisse/Unterlagen zur Vereinsumfrage:
 [Aufbau und Ergebnisse der Umfrage.pdf](https://github.com/user-attachments/files/24299200/Aufbau.und.Ergebnisse.der.Umfrage.pdf)
 
-# 
+# Erste Vorstands-Review: Aktueller Stand & Anforderungs-Priorisierung
+Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgestellt und gemeinsam geprüft, ob die Anforderungen korrekt priorisiert sind und ob wichtige Punkte fehlen oder ergänzt werden müssen.
+[Neue Anforderungen nach erster Abspreche mit Vorstand.docx](https://github.com/user-attachments/files/24316012/Neue.Anforderungen.nach.erster.Abspreche.mit.Vorstand.docx)
 
 # User Stories
 
@@ -61,8 +63,8 @@ Ergebnisse/Unterlagen zur Vereinsumfrage:
 | **3.9 – Teilnehmer- & Slotliste einsehen** | Als Admin möchte ich pro Event eine Übersicht aller Slots und Eintragungen sehen, damit ich den Planungsstand schnell erkenne. | 2 |
 | **3.10 – Event-Kategorien** | Als Admin möchte ich Events kategorisieren (Arbeitseinsatz, Veranstaltung, Versammlung), damit sie übersichtlich sind. |  |
 | **3.11 – Dokumente zu Events hochladen** | Als Admin möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können, damit alles zentral verfügbar ist. |  |
-| **3.12 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. | 2 |
-| **3.13 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 1 |
+| **3.12 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  |
+| **3.13 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 2 |
 
 ---
 
@@ -70,11 +72,10 @@ Ergebnisse/Unterlagen zur Vereinsumfrage:
 
 | User Story | Beschreibung | Inkrement |
 |-----------|--------------|-----------|
-| **4.1 – CSV-Export** | Als Admin/Vorstand möchte ich Mitglieder- oder Stundenlisten als CSV exportieren können. | 2 |
+| **4.1 – CSV-Export** | Als Admin/Vorstand möchte ich Mitglieder- oder Stundenlisten als CSV/Excel exportieren können. | 2 |
 | **4.2 – Einfache Berichte** | Als Admin/Vorstand möchte ich einfache Auswertungen sehen (z. B. Gesamtstunden), damit ich einen schnellen Überblick habe. |  |
 | **4.3 – Jahresstatistik** | Als Admin/Vorstand möchte ich eine Jahresstatistik inkl. Gesamtstunden, Eventbeteiligung und Aktivität pro Mitglied einsehen können. |  |
-| **4.4 – Eventliste als PDF exportieren** | Als Admin möchte ich pro Event eine Liste (Slots + Eintragungen + Status) als PDF exportieren können, damit ich sie teilen oder ausdrucken kann. | 2 |
-| **4.5 – Eventliste als Excel exportieren** | Als Admin möchte ich pro Event eine Liste (Slots + Eintragungen + Status) als Excel exportieren können, damit ich sie weiterverarbeiten kann. | 2 |
+| **4.4 – Eventliste als PDF/Excel exportieren** | Als Admin möchte ich pro Event eine Liste (Slots + Eintragungen + Status) als PDF exportieren können, damit ich sie teilen oder ausdrucken kann. | 2 |
 
 ---
 
@@ -82,7 +83,10 @@ Ergebnisse/Unterlagen zur Vereinsumfrage:
 
 | User Story | Beschreibung | Inkrement |
 |-----------|--------------|-----------|
-| **5.1 – Mobile-optimierte Nutzung** | Als Mitglied möchte ich die Anwendung bequem am Smartphone nutzen können, damit ich mich unterwegs für Slots anmelden und den Status prüfen kann. | 1 |
-| **5.2 – Login mit Mitgliedskonto** | Als Mitglied möchte ich mich mit meinem Mitgliedskonto anmelden können, damit nur berechtigte Personen Zugriff haben. | 1 |
-| **5.3 – Name bei Registrierung** | Als Mitglied möchte ich bei der Registrierung meinen Namen angeben, damit ich in Listen korrekt angezeigt werde. | 1 |
+| **5.1 – Mobile-optimierte Nutzung** | Als Mitglied möchte ich die Anwendung bequem am Smartphone nutzen können, damit ich mich unterwegs für Slots anmelden und den Status prüfen kann. | 2 |
+| **5.2 – Login mit Mitgliedskonto** | Als Mitglied möchte ich mich mit meinem Mitgliedskonto anmelden können, damit nur berechtigte Personen Zugriff haben. | 2 |
+| **5.3 – Mitgliedsprüfung & Name erfassen** | Als Nutzer möchte ich bei der Anmeldung **oder** spätestens bei der Eintragung in ein Event meinen Namen angeben, damit geprüft werden kann, ob ich als Mitglied in der Mitgliederliste vorhanden bin und damit ich in Listen korrekt angezeigt werde. | 1 |
+|
 
+## User Stories Version 1:
+[Version 1: Anforderungen zu Beginn.docx](https://github.com/user-attachments/files/24315981/Anforderungen.zu.Beginn.docx)
