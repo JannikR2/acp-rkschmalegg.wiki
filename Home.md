@@ -33,11 +33,11 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------|--------|
 | **1.1 – Mitgliederübersicht** | Als Admin/Vorstand möchte ich eine Liste aller Mitglieder sehen, damit ich Änderungen schnell überblicken kann. | 1 | DONE |
-| **1.2 – Gesamtstunden pro Mitglied** | Als Admin/Vorstand möchte ich die Gesamtzahl der geleisteten und genehmigten Stunden je Mitglied sehen. | 1 | |  |
-| **1.3 – Detailansicht eines Mitglieds** | Als Admin/Vorstand möchte ich durch Anklicken eines Mitglieds eine Detailansicht öffnen, um Eventteilnahmen und Stunden einzusehen. |  | |  |
-| **1.4 – Filter nach Jahr** | Als Admin/Vorstand möchte ich die Mitgliederübersicht nach Jahr filtern können, um Berichte einfacher zu erstellen. | 2 | |  |
-| **1.5 – Jahres- & Monatsübersicht (Mitglied)** | Als Mitglied möchte ich meine geleisteten Stunden nach Monat und Jahr filtern können. |  | |  |
-| **1.6 – Mitglieder per Excel importieren** | Als Admin/Vorstand möchte ich Mitglieder per Excel-Datei importieren können, damit ich Personen nicht manuell anlegen muss. | 2 | |  |
+| **1.2 – Gesamtstunden pro Mitglied** | Als Admin/Vorstand möchte ich die Gesamtzahl der geleisteten und genehmigten Stunden je Mitglied sehen. | 1 |  |
+| **1.3 – Detailansicht eines Mitglieds** | Als Admin/Vorstand möchte ich durch Anklicken eines Mitglieds eine Detailansicht öffnen, um Eventteilnahmen und Stunden einzusehen. |  |   |
+| **1.4 – Filter nach Jahr** | Als Admin/Vorstand möchte ich die Mitgliederübersicht nach Jahr filtern können, um Berichte einfacher zu erstellen. | 2 |  |
+| **1.5 – Jahres- & Monatsübersicht (Mitglied)** | Als Mitglied möchte ich meine geleisteten Stunden nach Monat und Jahr filtern können. |  |   |
+| **1.6 – Mitglieder per Excel importieren** | Als Admin/Vorstand möchte ich Mitglieder per Excel-Datei importieren können, damit ich Personen nicht manuell anlegen muss. | 2 |   |
 
 ---
 
@@ -45,12 +45,12 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------| -----------| 
-| ( **2.1 – Stunden eintragen** )| Als Mitglied möchte ich meine Arbeitsstunden online eintragen können. |  | |  |
-| **2.2 – Stunden genehmigen** | Als Admin/Vorstand möchte ich eingereichte Stunden mit einem Klick genehmigen oder ablehnen können. | 1 | |  |
-| **2.3 – Statusanzeige** | Als Mitglied möchte ich den aktuellen Status meiner eingereichten Stunden sehen können. | 2 | |  |
-| **2.4 – Benachrichtigung** | Als Mitglied möchte ich eine Benachrichtigung erhalten, sobald meine Stunden genehmigt oder abgelehnt wurden. |  | |  |
-| **2.5 – Kommentar bei Ablehnung** | Als Admin/Vorstand möchte ich beim Ablehnen von Stunden einen Kommentar hinterlassen können. |  | |  |
-| **2.6 – Erinnerung für fehlende Stundeneinträge** | Als Mitglied möchte ich automatische Erinnerungen erhalten, wenn Stunden nach einem Event fehlen. |  | |  |
+| ( **2.1 – Stunden eintragen** )| Als Mitglied möchte ich meine Arbeitsstunden online eintragen können. |  |   |
+| **2.2 – Stunden genehmigen** | Als Admin/Vorstand möchte ich eingereichte Stunden mit einem Klick genehmigen oder ablehnen können. | 1 |   |
+| **2.3 – Statusanzeige** | Als Mitglied möchte ich den aktuellen Status meiner eingereichten Stunden sehen können. | 2 |   |
+| **2.4 – Benachrichtigung** | Als Mitglied möchte ich eine Benachrichtigung erhalten, sobald meine Stunden genehmigt oder abgelehnt wurden. |  |   |
+| **2.5 – Kommentar bei Ablehnung** | Als Admin/Vorstand möchte ich beim Ablehnen von Stunden einen Kommentar hinterlassen können. |  |   |
+| **2.6 – Erinnerung für fehlende Stundeneinträge** | Als Mitglied möchte ich automatische Erinnerungen erhalten, wenn Stunden nach einem Event fehlen. |  |   |
 
 ---
 
@@ -58,19 +58,19 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------| -----------| 
-| **3.1 – Veranstaltung als Entwurf anlegen** | Als Admin möchte ich neue Events als Entwurf anlegen können, damit ich sie erst intern vorbereiten kann. | 1 | |  |
-| **3.2 – Slots mit Zeitangaben definieren** | Als Admin möchte ich zu einem Event vordefinierte Slots mit genauer Zeitangabe anlegen können (z. B. „Küche 08:00–13:00“), damit die Planung klar ist. | 1 | |  |
-| **3.3 – Vorab-Reservierungen im Entwurf** | Als Admin möchte ich mich selbst oder bestimmte Personen schon im Entwurf auf Slots eintragen können, damit wichtige Rollen frühzeitig abgedeckt sind. | 1 | |  |
-| **3.4 – Event freigeben/veröffentlichen** | Als Admin möchte ich ein vorbereitetes Event freigeben/veröffentlichen können, damit Mitglieder es sehen und sich anmelden können. | 1 | |  |
-| **3.5 – Eventliste für Mitglieder (nach Freigabe)** | Als Mitglied möchte ich freigegebene Events sehen können, damit ich mich für Slots eintragen kann. | 1 | |  |
-| **3.6 – Für freien Slot anmelden (Anfrage)** | Als Mitglied möchte ich mich für einen freien Slot anmelden können, damit ich eine Schicht übernehmen kann. | 1 | |  |
-| **3.7 – Slot-Anmeldungen genehmigen/ablehnen** | Als Admin möchte ich Slot-Anmeldungen genehmigen oder ablehnen können, damit Eintragungen erst nach Prüfung verbindlich sind. | 1 | |  |
-| **3.8 – Status je Slot anzeigen** | Als Mitglied möchte ich den Status meiner Slot-Anmeldung sehen (z. B. „angefragt“, „genehmigt“, „abgelehnt“), damit ich weiß, ob ich eingeplant bin. | 2 | |  |
+| **3.1 – Veranstaltung als Entwurf anlegen** | Als Admin möchte ich neue Events als Entwurf anlegen können, damit ich sie erst intern vorbereiten kann. | 1 |   |
+| **3.2 – Slots mit Zeitangaben definieren** | Als Admin möchte ich zu einem Event vordefinierte Slots mit genauer Zeitangabe anlegen können (z. B. „Küche 08:00–13:00“), damit die Planung klar ist. | 1 |   |
+| **3.3 – Vorab-Reservierungen im Entwurf** | Als Admin möchte ich mich selbst oder bestimmte Personen schon im Entwurf auf Slots eintragen können, damit wichtige Rollen frühzeitig abgedeckt sind. | 1 |  |
+| **3.4 – Event freigeben/veröffentlichen** | Als Admin möchte ich ein vorbereitetes Event freigeben/veröffentlichen können, damit Mitglieder es sehen und sich anmelden können. | 1 |   |
+| **3.5 – Eventliste für Mitglieder (nach Freigabe)** | Als Mitglied möchte ich freigegebene Events sehen können, damit ich mich für Slots eintragen kann. | 1 |  |
+| **3.6 – Für freien Slot anmelden (Anfrage)** | Als Mitglied möchte ich mich für einen freien Slot anmelden können, damit ich eine Schicht übernehmen kann. | 1 |   |
+| **3.7 – Slot-Anmeldungen genehmigen/ablehnen** | Als Admin möchte ich Slot-Anmeldungen genehmigen oder ablehnen können, damit Eintragungen erst nach Prüfung verbindlich sind. | 1 |  |
+| **3.8 – Status je Slot anzeigen** | Als Mitglied möchte ich den Status meiner Slot-Anmeldung sehen (z. B. „angefragt“, „genehmigt“, „abgelehnt“), damit ich weiß, ob ich eingeplant bin. | 2 |  |
 | **3.9 – Teilnehmer- & Slotliste einsehen** | Als Admin möchte ich pro Event eine Übersicht aller Slots und Eintragungen sehen, damit ich den Planungsstand schnell erkenne. | 2 | |  |
-| **3.10 – Event-Kategorien** | Als Admin möchte ich Events kategorisieren (Arbeitseinsatz, Veranstaltung, Versammlung), damit sie übersichtlich sind. |  | |  |
-| **3.11 – Dokumente zu Events hochladen** | Als Admin möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können, damit alles zentral verfügbar ist. |  | |  |
-| **3.12 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  | |  |
-| **3.13 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 2 | |  |
+| **3.10 – Event-Kategorien** | Als Admin möchte ich Events kategorisieren (Arbeitseinsatz, Veranstaltung, Versammlung), damit sie übersichtlich sind. |  |  |
+| **3.11 – Dokumente zu Events hochladen** | Als Admin möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können, damit alles zentral verfügbar ist. |  |  |
+| **3.12 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  |  |
+| **3.13 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 2 |  |
 
 ---
 
@@ -78,10 +78,10 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------| -----------| 
-| **4.1 – CSV-Export** | Als Admin/Vorstand möchte ich Mitglieder- oder Stundenlisten als CSV/Excel exportieren können. | 2 ||  |
-| **4.2 – Einfache Berichte** | Als Admin/Vorstand möchte ich einfache Auswertungen sehen (z. B. Gesamtstunden), damit ich einen schnellen Überblick habe. |  ||  |
-| **4.3 – Jahresstatistik** | Als Admin/Vorstand möchte ich eine Jahresstatistik inkl. Gesamtstunden, Eventbeteiligung und Aktivität pro Mitglied einsehen können. |  ||  |
-| **4.4 – Eventliste als PDF/Excel exportieren** | Als Admin möchte ich pro Event eine Liste (Slots + Eintragungen + Status) als PDF exportieren können, damit ich sie teilen oder ausdrucken kann. | 2 ||  |
+| **4.1 – CSV-Export** | Als Admin/Vorstand möchte ich Mitglieder- oder Stundenlisten als CSV/Excel exportieren können. | 2 |  |
+| **4.2 – Einfache Berichte** | Als Admin/Vorstand möchte ich einfache Auswertungen sehen (z. B. Gesamtstunden), damit ich einen schnellen Überblick habe. |  |  |
+| **4.3 – Jahresstatistik** | Als Admin/Vorstand möchte ich eine Jahresstatistik inkl. Gesamtstunden, Eventbeteiligung und Aktivität pro Mitglied einsehen können. |  |  |
+| **4.4 – Eventliste als PDF/Excel exportieren** | Als Admin möchte ich pro Event eine Liste (Slots + Eintragungen + Status) als PDF exportieren können, damit ich sie teilen oder ausdrucken kann. | 2 |  |
 
 ---
 
