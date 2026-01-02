@@ -40,7 +40,7 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 | User Story | Beschreibung | Inkrement |
 |-----------|--------------|-----------|
-| **2.1 – Stunden eintragen** | Als Mitglied möchte ich meine Arbeitsstunden online eintragen können. | 1 |
+| ( **2.1 – Stunden eintragen** )| Als Mitglied möchte ich meine Arbeitsstunden online eintragen können. |  |
 | **2.2 – Stunden genehmigen** | Als Admin/Vorstand möchte ich eingereichte Stunden mit einem Klick genehmigen oder ablehnen können. | 1 |
 | **2.3 – Statusanzeige** | Als Mitglied möchte ich den aktuellen Status meiner eingereichten Stunden sehen können. | 2 |
 | **2.4 – Benachrichtigung** | Als Mitglied möchte ich eine Benachrichtigung erhalten, sobald meine Stunden genehmigt oder abgelehnt wurden. |  |
