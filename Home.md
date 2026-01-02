@@ -1,5 +1,7 @@
 # Welcome to the acp-rkschmalegg wiki!
 
+# Vereinsmanager rk-schmalegg
+
 # Vision Board:
 [rkschmalegg_The_Product_Vision_Board-acp - Vereinsmanager (Event_Arbeitstunden)_Anika_Jannik.pdf](https://github.com/user-attachments/files/23821463/rkschmalegg_The_Product_Vision_Board-acp.-.Vereinsmanager.Event_Arbeitstunden._Anika_Jannik.pdf)
 
@@ -12,7 +14,7 @@
 | Jannik       | 40h                     |          20h         |    20h    |           |
 | **Gesamt**   | **80h**                 |                      |           |           |
 
-# Vereinsmanager rk-schmalegg
+# Anforderungserhebung und Reviews
 
 ## Umfrage im Verein
 Ergebnisse/Unterlagen zur Vereinsumfrage:
