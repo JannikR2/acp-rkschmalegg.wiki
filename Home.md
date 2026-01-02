@@ -12,6 +12,8 @@
 | Jannik       | 40h                     |          20h         |    20h    |           |
 | **Gesamt**   | **80h**                 |                      |           |           |
 
+# Vereinsmanager rk-schmalegg
+
 ## Umfrage im Verein
 Ergebnisse/Unterlagen zur Vereinsumfrage:
 [Aufbau und Ergebnisse der Umfrage.pdf](https://github.com/user-attachments/files/24299200/Aufbau.und.Ergebnisse.der.Umfrage.pdf)
