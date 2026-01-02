@@ -31,8 +31,8 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 ## Epic 1: Mitgliederverwaltung
 
 | User Story | Beschreibung | Inkrement | Status |
-|-----------|--------------|-----------|-----------|
-| **1.1 – Mitgliederübersicht** | Als Admin/Vorstand möchte ich eine Liste aller Mitglieder sehen, damit ich Änderungen schnell überblicken kann. | 1 | | DONE |
+|-----------|--------------|-----------|--------|
+| **1.1 – Mitgliederübersicht** | Als Admin/Vorstand möchte ich eine Liste aller Mitglieder sehen, damit ich Änderungen schnell überblicken kann. | 1 | DONE |
 | **1.2 – Gesamtstunden pro Mitglied** | Als Admin/Vorstand möchte ich die Gesamtzahl der geleisteten und genehmigten Stunden je Mitglied sehen. | 1 | |  |
 | **1.3 – Detailansicht eines Mitglieds** | Als Admin/Vorstand möchte ich durch Anklicken eines Mitglieds eine Detailansicht öffnen, um Eventteilnahmen und Stunden einzusehen. |  | |  |
 | **1.4 – Filter nach Jahr** | Als Admin/Vorstand möchte ich die Mitgliederübersicht nach Jahr filtern können, um Berichte einfacher zu erstellen. | 2 | |  |
