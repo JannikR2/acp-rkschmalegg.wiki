@@ -98,5 +98,5 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 - Für die Programmierung und die Umsetzung der Inkremente werden Copilot und ChatGPT unterstützend eingesetzt. Sie helfen bei Vorschlägen zur Umsetzung, beim Coding sowie bei der Fehleranalyse und Fehlerbehebung.
 
 
-[Dokumentation_KI_Einsatz_Vereinsmanager_RK_Schmalegg.pdf](https://github.com/user-attachments/files/24409073/Dokumentation_KI_Einsatz_Vereinsmanager_RK_Schmalegg.pdf)
+[Dokumentation_KI_Einsatz_Vereinsmanager_RK_Schmalegg.pdf](https://github.com/user-attachments/files/24409098/Dokumentation_KI_Einsatz_Vereinsmanager_RK_Schmalegg.pdf)
 
