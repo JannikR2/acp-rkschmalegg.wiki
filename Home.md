@@ -10,7 +10,7 @@
 
 | Teammitglied | Geplante Stunden (40h) | Verbrauchte Stunden | Verfügbar | Kommentar |
 |--------------|-------------------------|----------------------|-----------|-----------|
-| Anika        | 40h                     |          28h         |    12h    |           |
+| Anika        | 40h                     |          29h         |    11h    |           |
 | Jannik       | 40h                     |          28h         |    12h    |           |
 | **Gesamt**   | **80h**                 |                      |           |           |
 
