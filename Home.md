@@ -59,10 +59,10 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------| -----------| 
-| **3.1 – Veranstaltung als Entwurf anlegen** | Als Admin möchte ich neue Events als Entwurf anlegen können, damit ich sie erst intern vorbereiten kann. | 1 |   |
+| **3.1 – Veranstaltung als Entwurf anlegen** | Als Admin möchte ich neue Events als Entwurf anlegen können, damit ich sie erst intern vorbereiten kann. | 1 | DONE |
 | **3.2 – Slots mit Zeitangaben definieren** | Als Admin möchte ich zu einem Event vordefinierte Slots mit genauer Zeitangabe anlegen können (z. B. „Küche 08:00–13:00“), damit die Planung klar ist. | 1 | DONE |
 | **3.3 – Vorab-Reservierungen im Entwurf** | Als Admin möchte ich mich selbst oder bestimmte Personen schon im Entwurf auf Slots eintragen können, damit wichtige Rollen frühzeitig abgedeckt sind. | 1 | DONE |
-| **3.4 – Event freigeben/veröffentlichen** | Als Admin möchte ich ein vorbereitetes Event freigeben/veröffentlichen können, damit Mitglieder es sehen und sich anmelden können. | 1 |   |
+| **3.4 – Event freigeben/veröffentlichen** | Als Admin möchte ich ein vorbereitetes Event freigeben/veröffentlichen können, damit Mitglieder es sehen und sich anmelden können. | 1 | DONE |
 | **3.5 – Eventliste für Mitglieder (nach Freigabe)** | Als Mitglied möchte ich freigegebene Events sehen können, damit ich mich für Slots eintragen kann. | 1 | DONE |
 | **3.6 – Für freien Slot anmelden (Anfrage)** | Als Mitglied möchte ich mich für einen freien Slot anmelden können, damit ich eine Schicht übernehmen kann. | 1 | DONE  |
 | (**3.7 – Slot-Anmeldungen genehmigen/ablehnen**) | Als Admin möchte ich Slot-Anmeldungen genehmigen oder ablehnen können, damit Eintragungen erst nach Prüfung verbindlich sind. |  |  |
