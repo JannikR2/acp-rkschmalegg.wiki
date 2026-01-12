@@ -26,6 +26,10 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 [Neue Anforderungen nach erster Absprache mit Vorstand.pdf](https://github.com/user-attachments/files/24409156/Neue.Anforderungen.nach.erster.Absprache.mit.Vorstand.pdf)
 
+## Zweite Vorstands-Review: Aktueller Stand & Anforderungs-Priorisierung
+
+Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei wurde festgestellt, dass die für Inkrement 2 geplanten User Stories mit den Anforderungen und Vorstellungen der Vorstandschaft übereinstimmen.
+
 
 # User Stories
 
