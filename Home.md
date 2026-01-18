@@ -80,7 +80,9 @@ Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei w
 | **3.10 – Dokumente zu Events hochladen** | Als Admin möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können, damit alles zentral verfügbar ist. |  |  |
 | **3.11 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  |  |
 | **3.12 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 2 |  |
-| **3.13 – Event-Kategorien mit Slots** | Als Admin möchte ich innerhalb eines Events Kategorien anlegen können und darunter mehrere Zeitslots erstellen können, um Einsätze übersichtlich zu strukturieren und die Anmeldung für Helfer:innen zu vereinfachen. | 2 |  |
+| **3.13 – Event-Kategorien mit Slots** | Als Admin möchte ich innerhalb eines Events Kategorien anlegen können und darunter mehrere Zeitslots erstellen können, um Einsätze übersichtlich zu strukturieren und die Anmeldung für Helfer:innen zu vereinfachen. | 2 | Review |
+| **3.14 – Änderungssperre für Mitglied nach Eventende** | Als Admin möchte ich nach dem Ende eines Turniers/Events verhindern, dass Mitglieder ihre Einträge noch ändern können, sodass nachträgliche Manipulationen und Zeitbetrug vermieden werden.
+ |  |  |
 
 
 
