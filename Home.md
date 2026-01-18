@@ -34,7 +34,7 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei wurde festgestellt, dass die für Inkrement 2 geplanten User Stories mit den Anforderungen und Vorstellungen der Vorstandschaft übereinstimmen.
 
-## Drittes Vorstands-Meeting: Erweiterungen & neue Anforderungen
+## Drittes Vorstands-Review: Erweiterungen & neue Anforderungen
 
 Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es wurden weitere Anforderungen ergänzt: Die Idee, Kategorien innerhalb eines Events für Timeslots einzuführen, wurde vorgeschlagen und vom Vorstand sehr positiv aufgenommen, da dadurch mehr Struktur und Übersichtlichkeit entsteht. Zusätzlich wurde das Thema Zeitbetrug angesprochen, weshalb eine neue User Story zur Änderungssperre nach Eventende für die weiteren Inkremente aufgenommen wurde.
 
