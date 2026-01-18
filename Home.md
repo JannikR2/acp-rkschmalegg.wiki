@@ -14,7 +14,7 @@ Persona 2: „Das engagierte Mitglied“ (Laura, 23): erledigt alles gern am Sma
 
 | Teammitglied | Geplante Stunden (40h) | Verbrauchte Stunden | Verfügbar | Kommentar |
 |--------------|-------------------------|----------------------|-----------|-----------|
-| Anika        | 40h                     |          32h         |    8h     |           |
+| Anika        | 40h                     |          34h         |    6h     |           |
 | Jannik       | 40h                     |          32h         |    8h     |           |
 | **Gesamt**   | **80h**                 |                      |           |           |
 
