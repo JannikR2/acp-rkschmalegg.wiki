@@ -104,8 +104,8 @@ Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei w
 
 # KPI Berechnung
 In dieser Datei sind die Kennzahlen zur Zeitersparnis (Bearbeitungszeit der Stundenliste je Event) inkl. Annahmen, Berechnungslogik und jährlicher Hochrechnung zusammengefasst; die finalen Werte werden nach Verfügbarkeit noch durch den Vorstand validiert.
-[KPI_Berechnung.pdf](https://github.com/user-attachments/files/24695344/KPI_Berechnung.pdf)
 
+[KPI_Berechnung.pdf](https://github.com/user-attachments/files/24695344/KPI_Berechnung.pdf)
 
 
 # Umsetzung Hilfsmittel
