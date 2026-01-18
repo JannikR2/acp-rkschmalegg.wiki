@@ -102,6 +102,12 @@ Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei w
 ## User Stories Version 1:
 [Version 1: Anforderungen zu Beginn.docx](https://github.com/user-attachments/files/24315981/Anforderungen.zu.Beginn.docx)
 
+# KPI Berechnung
+In dieser Datei sind die Kennzahlen zur Zeitersparnis (Bearbeitungszeit der Stundenliste je Event) inkl. Annahmen, Berechnungslogik und jährlicher Hochrechnung zusammengefasst; die finalen Werte werden nach Verfügbarkeit noch durch den Vorstand validiert.
+[KPI_Berechnung.pdf](https://github.com/user-attachments/files/24695344/KPI_Berechnung.pdf)
+
+
+
 # Umsetzung Hilfsmittel
 - Für die Ausformulierung der Anforderungen und die Auswertung der Umfrage wurde ChatGPT unterstützend genutzt, um die selbst erarbeiteten Inhalte sprachlich klar und verständlich auszuformulieren.
 - Für die Programmierung und die Umsetzung der Inkremente werden Copilot und ChatGPT unterstützend eingesetzt. Sie helfen bei Vorschlägen zur Umsetzung, beim Coding sowie bei der Fehleranalyse und Fehlerbehebung.
