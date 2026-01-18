@@ -47,6 +47,7 @@ Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei w
 | **1.4 – Filter nach Jahr** | Als Admin/Vorstand möchte ich die Mitgliederübersicht nach Jahr filtern können, um Berichte einfacher zu erstellen. | 2 | Review |
 | **1.5 – Jahres- & Monatsübersicht (Mitglied)** | Als Mitglied möchte ich meine geleisteten Stunden nach Monat und Jahr filtern können. |  |   |
 | **1.6 – Mitglieder per Excel importieren** | Als Admin/Vorstand möchte ich Mitglieder per Excel-Datei importieren können, damit ich Personen nicht manuell anlegen muss. | 2 |   |
+| **1.7 – Filter nach Jahr** | Als Mitglied möchte ich die Events nach Jahr filtern können, um schnell den Überblick über anstehende Events in einem bestimmten Jahr zu erhalten. | 2 | Review |
 
 ---
 
@@ -79,6 +80,10 @@ Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei w
 | **3.10 – Dokumente zu Events hochladen** | Als Admin möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können, damit alles zentral verfügbar ist. |  |  |
 | **3.11 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  |  |
 | **3.12 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 2 |  |
+| **3.13 – Event-Kategorien mit Slots** | Als Admin möchte ich innerhalb eines Events Kategorien anlegen können und darunter mehrere Zeitslots erstellen können, um Einsätze übersichtlich zu strukturieren und die Anmeldung für Helfer:innen zu vereinfachen. | 2 |  |
+
+
+
 
 ---
 
