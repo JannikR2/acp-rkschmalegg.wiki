@@ -34,6 +34,9 @@ Im Austausch mit einem Vorstandsmitglied wurde der erste, aktuelle Stand vorgest
 
 Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei wurde festgestellt, dass die für Inkrement 2 geplanten User Stories mit den Anforderungen und Vorstellungen der Vorstandschaft übereinstimmen.
 
+## Drittes Vorstands-Meeting: Erweiterungen & neue Anforderungen
+
+Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es wurden weitere Anforderungen ergänzt: Die Idee, Kategorien innerhalb eines Events für Timeslots einzuführen, wurde vorgeschlagen und vom Vorstand sehr positiv aufgenommen, da dadurch mehr Struktur und Übersichtlichkeit entsteht. Zusätzlich wurde das Thema Zeitbetrug angesprochen, weshalb eine neue User Story zur Änderungssperre nach Eventende für die weiteren Inkremente aufgenommen wurde.
 
 # User Stories
 
@@ -81,12 +84,7 @@ Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei w
 | **3.11 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  |  |
 | **3.12 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 2 |  |
 | **3.13 – Event-Kategorien mit Slots** | Als Admin möchte ich innerhalb eines Events Kategorien anlegen können und darunter mehrere Zeitslots erstellen können, um Einsätze übersichtlich zu strukturieren und die Anmeldung für Helfer:innen zu vereinfachen. | 2 | Review |
-| **3.14 – Änderungssperre für Mitglied nach Eventende** | Als Admin möchte ich nach dem Ende eines Turniers/Events verhindern, dass Mitglieder ihre Einträge noch ändern können, sodass nachträgliche Manipulationen und Zeitbetrug vermieden werden.
- |  |  |
-
-
-
-
+| **3.14 – Änderungssperre für Mitglied nach Eventende** | Als Admin möchte ich nach dem Ende eines Turniers/Events verhindern, dass Mitglieder ihre Einträge noch ändern können, sodass nachträgliche Manipulationen und Zeitbetrug vermieden werden.|  |  
 ---
 
 ## Epic 4: Berichte & Exporte
