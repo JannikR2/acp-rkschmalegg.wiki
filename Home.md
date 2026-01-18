@@ -4,6 +4,10 @@
 
 # Vision Board:
 [rkschmalegg_The_Product_Vision_Board-acp - Vereinsmanager (Event_Arbeitstunden)_Anika_Jannik.pdf](https://github.com/user-attachments/files/23821463/rkschmalegg_The_Product_Vision_Board-acp.-.Vereinsmanager.Event_Arbeitstunden._Anika_Jannik.pdf)
+### Persona
+Persona 1: „Der überlastete Vorstand“ (Thomas, 52): organisiert die Vereinsverwaltung mit Excel/Papier/E-Mail, hat hohen manuellen Aufwand und wünscht sich eine zentrale Lösung, bei der er Stundenlisten nur noch prüfen und verteilen (teilen/drucken) muss. 
+
+Persona 2: „Das engagierte Mitglied“ (Laura, 23): erledigt alles gern am Smartphone, möchte sich schnell digital für Events/Zeit-Slots anmelden, um anschließend auf einen Blick zu sehen, wo sie angemeldet ist und zu welchen Terminen – ohne Papier und Rückfragen.
 
 # Zeitmanagement
 ##  Stundenmanagement
