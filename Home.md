@@ -103,6 +103,8 @@ Nach Inkrement 1 wurde erneut ein Review mit dem Vorstand durchgeführt; dabei w
 | **5.4 – Mitgliedsprüfung & Name erfassen** | Als Nutzer möchte ich bei der Anmeldung **oder** spätestens bei der Eintragung in ein Event meinen Namen angeben, damit geprüft werden kann, ob ich als Mitglied in der Mitgliederliste vorhanden bin und damit ich in Listen korrekt angezeigt werde. | 1 | DONE |
 
 
+Durch die Einbindung des Vereinslogos sowie angepasster Funktionalitäten nach den Wünschen des Vereins wird dem User eine individualisierte Lösung geboten.
+
 ## User Stories Version 1:
 [Version 1: Anforderungen zu Beginn.docx](https://github.com/user-attachments/files/24315981/Anforderungen.zu.Beginn.docx)
 
