@@ -46,9 +46,9 @@ Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es
 |-----------|--------------|-----------|--------|
 | **1.1 – Mitgliederübersicht** | Als Admin/Vorstand möchte ich eine Liste aller Mitglieder sehen, damit ich Änderungen schnell überblicken kann. | 1 | DONE |
 | **1.2 – Gesamtstunden pro Mitglied** | Als Admin/Vorstand möchte ich die Gesamtzahl der geleisteten/geplanten Stunden je Mitglied sehen. | 2 | Review |
-| **1.3 – Detailansicht eines Mitglieds** | Als Admin/Vorstand möchte ich durch Anklicken eines Mitglieds eine Detailansicht öffnen, um Eventteilnahmen und Stunden einzusehen. |  |   |
+| **1.3 – Detailansicht eines Mitglieds** | Als Admin/Vorstand möchte ich durch Anklicken eines Mitglieds eine Detailansicht öffnen, um Eventteilnahmen und Stunden einzusehen. | 3 |   |
 | **1.4 – Filter nach Jahr** | Als Admin/Vorstand möchte ich die Mitgliederübersicht nach Jahr filtern können, um Berichte einfacher zu erstellen. | 2 | Review |
-| **1.5 – Jahres- & Monatsübersicht (Mitglied)** | Als Mitglied möchte ich meine geleisteten Stunden nach Monat und Jahr filtern können. |  |   |
+| **1.5 – Jahres- & Monatsübersicht (Mitglied)** | Als Mitglied möchte ich meine geleisteten Stunden nach Monat und Jahr filtern können. | 3 |   |
 | **1.6 – Mitglieder per Excel importieren** | Als Admin/Vorstand möchte ich Mitglieder per Excel-Datei importieren können, damit ich Personen nicht manuell anlegen muss. | 2 |   |
 | **1.7 – Filter nach Jahr** | Als Mitglied möchte ich die Events nach Jahr filtern können, um schnell den Überblick über anstehende Events in einem bestimmten Jahr zu erhalten. | 2 | Review |
 
@@ -79,12 +79,12 @@ Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es
 | **3.6 – Für freien Slot anmelden (Anfrage)** | Als Mitglied möchte ich mich für einen freien Slot anmelden können, damit ich eine Schicht übernehmen kann. | 1 | DONE  |
 | (**3.7 – Slot-Anmeldungen genehmigen/ablehnen**) | Als Admin möchte ich Slot-Anmeldungen genehmigen oder ablehnen können, damit Eintragungen erst nach Prüfung verbindlich sind. |  |  |
 | **3.8 – Teilnehmer- & Slotliste einsehen** | Als Admin möchte ich pro Event eine Übersicht aller Slots und Eintragungen sehen, damit ich den Planungsstand schnell erkenne. | 2 | Review |
-| **3.9 – Event-Kategorien** | Als Admin möchte ich Events kategorisieren (Arbeitseinsatz, Veranstaltung, Versammlung), damit sie übersichtlich sind. |  | Review |
+| **3.9 – Event-Kategorien** | Als Admin möchte ich Events kategorisieren (Arbeitseinsatz, Veranstaltung, Versammlung), damit sie übersichtlich sind. | 2 | Review |
 | **3.10 – Dokumente zu Events hochladen** | Als Admin möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können, damit alles zentral verfügbar ist. |  |  |
 | **3.11 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  |  |
 | **3.12 – Zugriff per Link (WhatsApp)** | Als Mitglied möchte ich ein freigegebenes Event über einen Link öffnen können, damit es einfach in einer WhatsApp-Gruppe geteilt werden kann. | 2 |  |
 | **3.13 – Event-Kategorien mit Slots** | Als Admin möchte ich innerhalb eines Events Kategorien anlegen können und darunter mehrere Zeitslots erstellen können, um Einsätze übersichtlich zu strukturieren und die Anmeldung für Helfer:innen zu vereinfachen. | 2 | Review |
-| **3.14 – Änderungssperre für Mitglied nach Eventende** | Als Admin möchte ich nach dem Ende eines Turniers/Events verhindern, dass Mitglieder ihre Einträge noch ändern können, sodass nachträgliche Manipulationen und Zeitbetrug vermieden werden.|  |  
+| **3.14 – Änderungssperre für Mitglied nach Eventende** | Als Admin möchte ich nach dem Ende eines Turniers/Events verhindern, dass Mitglieder ihre Einträge noch ändern können, sodass nachträgliche Manipulationen und Zeitbetrug vermieden werden.| 3 |  |
 ---
 
 ## Epic 4: Berichte & Exporte
@@ -92,7 +92,7 @@ Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------| -----------| 
 | **4.1 – CSV-Export** | Als Admin/Vorstand möchte ich Mitglieder- oder Stundenlisten als CSV/Excel exportieren können. | 2 | Review |
-| **4.2 – Einfache Berichte** | Als Admin/Vorstand möchte ich einfache Auswertungen sehen (z. B. Gesamtstunden), damit ich einen schnellen Überblick habe. |  |  |
+| **4.2 – Einfache Berichte** | Als Admin/Vorstand möchte ich einfache Auswertungen sehen (z. B. Gesamtstunden je Mitglied), damit ich einen schnellen Überblick habe. |  | erledigt? |
 | **4.3 – Jahresstatistik** | Als Admin/Vorstand möchte ich eine Jahresstatistik inkl. Gesamtstunden, Eventbeteiligung und Aktivität pro Mitglied einsehen können. |  |  |
 | **4.4 – Eventliste als PDF/Excel exportieren** | Als Admin möchte ich pro Event eine Liste (Slots + Eintragungen + Status) als PDF exportieren können, damit ich sie teilen oder ausdrucken kann. | 2 | Review |
 
