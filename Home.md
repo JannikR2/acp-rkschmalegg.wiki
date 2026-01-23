@@ -67,7 +67,7 @@ Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es
 
 ---
 
-## Epic 3: Veranstaltungen, Slots & Anmeldungen (Admin-Workflow)
+## Epic 3: Veranstaltungen, Slots & Anmeldungen
 
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------| -----------| 
