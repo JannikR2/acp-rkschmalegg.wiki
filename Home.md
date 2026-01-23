@@ -78,7 +78,7 @@ Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es
 | **3.5 – Eventliste für Mitglieder (nach Freigabe)** | Als Mitglied möchte ich freigegebene Events sehen können, damit ich mich für Slots eintragen kann. | 1 | DONE |
 | **3.6 – Für freien Slot anmelden (Anfrage)** | Als Mitglied möchte ich mich für einen freien Slot anmelden können, damit ich eine Schicht übernehmen kann. | 1 | DONE  |
 | (**3.7 – Slot-Anmeldungen genehmigen/ablehnen**) | Als Admin möchte ich Slot-Anmeldungen genehmigen oder ablehnen können, damit Eintragungen erst nach Prüfung verbindlich sind. |  |  |
-| **3.8 – Teilnehmer- & Slotliste einsehen** | Als Admin möchte ich pro Event eine Übersicht aller Slots und Eintragungen sehen, damit ich den Planungsstand schnell erkenne. | 2 | Review |
+| **3.8 – Teilnehmer- & Slotliste einsehen** | Als Admin möchte ich pro Event eine Übersicht aller Slots und Eintragungen sehen, damit ich den Planungsstand schnell erkenne. | 2 | DONE |
 | **3.9 – Event-Kategorien** | Als Admin möchte ich Events kategorisieren (Arbeitseinsatz, Veranstaltung, Versammlung), damit sie übersichtlich sind. | 3 |  |
 | **3.10 – Dokumente zu Events hochladen** | Als Admin möchte ich Dokumente wie Helferlisten oder Ablaufpläne zu Events hochladen können, damit alles zentral verfügbar ist. |  |  |
 | **3.11 – Kalenderansicht der Events** | Als Mitglied möchte ich alle freigegebenen Events in einer Kalenderansicht sehen und beim Anklicken direkt zu den Details gelangen, damit ich Termine schnell finde. |  |  |
