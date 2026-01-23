@@ -102,9 +102,9 @@ Im dritten Austausch mit dem Vorstand wurde der aktuelle Stand besprochen und es
 
 | User Story | Beschreibung | Inkrement | Status |
 |-----------|--------------|-----------| -----------| 
-| **5.1 – Mobile-optimierte Nutzung** | Als Mitglied möchte ich die Anwendung bequem am Smartphone nutzen können, damit ich mich unterwegs für Slots anmelden und den Status prüfen kann. | 2 |  |
-| **5.2 – Login mit Mitgliedskonto** | Als Mitglied möchte ich mich mit meinem Mitgliedskonto anmelden können, damit nur berechtigte Personen Zugriff haben. | 2 |  |
-| **5.3 – Login mit Admin-Konto** | Als Admin möchte ich mich mit meinem Admin-Konto anmelden können, damit nur berechtigte Personen Zugriff auf den Administrationsbereich haben. | 2 |  |
+| **5.1 – Mobile-optimierte Nutzung** | Als Mitglied möchte ich die Anwendung bequem am Smartphone nutzen können, damit ich mich unterwegs für Slots anmelden und den Status prüfen kann. | 3 | in progress |
+| **5.2 – Login mit Mitgliedskonto** | Als Mitglied möchte ich mich mit meinem Mitgliedskonto anmelden können, damit nur berechtigte Personen Zugriff haben. | 2 | DONE |
+| **5.3 – Login mit Admin-Konto** | Als Admin möchte ich mich mit meinem Admin-Konto anmelden können, damit nur berechtigte Personen Zugriff auf den Administrationsbereich haben. | 2 | DONE |
 | **5.4 – Mitgliedsprüfung & Name erfassen** | Als Nutzer möchte ich bei der Anmeldung **oder** spätestens bei der Eintragung in ein Event meinen Namen angeben, damit geprüft werden kann, ob ich als Mitglied in der Mitgliederliste vorhanden bin und damit ich in Listen korrekt angezeigt werde. | 1 | DONE |
 
 
